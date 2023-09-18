@@ -31,11 +31,49 @@ By asking participants what they liked about each design, we could combine all t
 
 ### Test Plan Results
 
-#### Summary
+### Summary
 
 Overall, participants liked the second design more and all the favoured design elements from each design can be summarised below: 
 
-* 
+* Simplistic design 
+* Showing more artwork at once increases positive browsing experience 
+* Reminder of updates is a good feature to incorporate
+* Overlay of the 'comment' icon is good 
+
+#### Question 1 Results
+
+1. What do you like about design 1? 
+<p align="center">
+  <img width="753" alt="image" src="https://github.com/UQdeco3500/NewsBusters/assets/109856704/a0299146-2ea3-4674-b0c7-b53acb15135e">
+</p>
+
+#### Question 2 Results
+
+2. What do you like about design 2? 
+<p align="center">
+  <img width="753" alt="image" src="https://github.com/UQdeco3500/NewsBusters/assets/109856704/f917f10d-17af-4fa9-90f8-1adf3b4c4c46">
+</p>
+
+#### Question 3 Results
+
+3. What do you like about design 3? 
+<p align="center">
+  <img width="753" alt="image" src="https://github.com/UQdeco3500/NewsBusters/assets/109856704/103b1047-b8fa-42d3-bbc2-547e909ce0d6">
+</p>
+
+#### Question 4 Results
+
+4. Which design do you like the most as a 'Home/feed page' for an application?
+<p align="center">
+  <img width="747" alt="image" src="https://github.com/UQdeco3500/NewsBusters/assets/109856704/17100d87-f5e8-4eea-a5a0-a794d51c3558">
+</p>
+
+
+## High-fidelity Prototype
+
+Based on these insights gathered from the user research, a high-fidelity prototype is produced exhibiting a similar layout design seen in design 2. 
+
+
 
 
 

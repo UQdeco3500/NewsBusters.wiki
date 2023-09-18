@@ -1,4 +1,4 @@
-## Feature Description
+# Feature Description
 
 This feature will show users all the credible artwork that has been detected to be safe/non-AI generated and facilitate an online environment where users can discuss the artworks that they are interested in. The purpose of incorporating this feature is to create an authentic space where users can browse artwork content without being worried and sceptical of the content shown. 
 
@@ -17,6 +17,25 @@ Three low-fidelity prototypes were designed to test the overall layout of the 'H
 * Design 2: This design will display the trending authentic artwork in a reduced sizing where it shows how many posts are made on the day (this could be changed depending on what the users want to see). It also welcomes the user by saying 'Welcome Back' with the user's profile being on the side. Users will be able to participate in group discussions by clicking on the purple icon located on the top right corner of each 'card'.
 
 * Design 3: This design exhibits similar design ideas as design 2. It incorporates a 'welcome back' text at the centre along with the user's profile. Below it displays all the trending artwork except it would be a horizontal scroll instead of a vertical scroll. Users will be able to participate in the discussion group by clicking on the button below. 
+
+## Test Plan 
+
+Using the low-fidelity prototypes above, a survey was conducted with the purpose of gathering user opinions on their preferred layout to make design decisions for the high-fidelity prototype. Six people participated in the survey. The following questions were asked: 
+
+1. What do you like about design 1? 
+2. What do you like about design 2? 
+3. What do you like about design 3? 
+4. Which design do you like the most as a 'Home/feed page' for an application?
+
+By asking participants what they liked about each design, we could combine all the good design elements together to develop a high-fidelity prototype. 
+
+### Test Plan Results
+
+#### Summary
+
+Overall, participants liked the second design more and all the favoured design elements from each design can be summarised below: 
+
+* 
 
 
 

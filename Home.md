@@ -1,5 +1,11 @@
 # Welcome to the NewsBusters Wiki!
 
+Welcome to our wiki page! Our chosen domain is fake news and we are specifically focusing on helping others with detecting AI-generated art online. We intend to create an application that will include the functionality of accurately detecting AI-generated art whilst incorporating social and mobile design components. Our targeted audience are artist, people who are interested in buying art and people who regularly consume art content on social media. In this space, you will be able to see research findings and the development of our features after each standup. 
+
+**Team Memebers**
+
+> Yin (Alice) Fang (46989288, aalice23)
+
 ## Stand-up 1
 ### Findings
 * [Literature Findings](https://github.com/UQdeco3500/NewsBusters/wiki/Literature-Review-and-Insights)

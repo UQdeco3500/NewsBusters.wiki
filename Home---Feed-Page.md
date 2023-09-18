@@ -7,7 +7,7 @@ This feature will show users all the credible artwork that has been detected to 
 Three low-fidelity prototypes were designed to test the overall layout of the 'Home page' of the application. Creating several different layout designs for user testing can help with informing design decisions for the future development of high-fidelity prototypes. 
 
 <p align="center">
-  <img width="1000" height="500" src="https://github.com/UQdeco3500/NewsBusters/assets/109856704/690137a9-024b-4dfe-9ac8-54ac6e74ef72">
+  <img width="1000" height="500" src= "https://github.com/UQdeco3500/NewsBusters/assets/109856704/56e5f644-21b9-4333-9ac3-f45ebb237bbd">
 </p>
 
 ### Design Description 

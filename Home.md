@@ -4,7 +4,11 @@ Welcome to our wiki page! Our chosen domain is fake news and we are specifically
 
 **Team Memebers**
 
-> Yin (Alice) Fang (46989288, aalice23)
+> Yin (Alice) Fang, 46989288 ([aalice23](https://github.com/aalice23))
+> Jacky Cao, [student number] (github link) 
+> Kevin Kao, [student number] (github link) 
+> Regina, [student number] (github link) 
+> Rico, [student number] (github link) 
 
 ## Stand-up 1
 ### Findings

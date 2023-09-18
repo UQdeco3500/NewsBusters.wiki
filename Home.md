@@ -5,6 +5,7 @@
 * [Interview Insights](https://github.com/UQdeco3500/NewsBusters/wiki/Interviews)
 
 ## Concept Idea
+* [Idea Change](https://github.com/UQdeco3500/NewsBusters/wiki/Issues-and-changes-to-plans)
 * [Concept Ideation](https://github.com/UQdeco3500/NewsBusters/wiki/Concept-Ideation)
 
 ## Features

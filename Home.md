@@ -10,3 +10,4 @@
 * [Concept Ideation](https://github.com/UQdeco3500/NewsBusters/wiki/Concept-Ideation)
 
 ### Features
+* [Marketplace ](https://github.com/UQdeco3500/NewsBusters/wiki/Marketplace-prototype)

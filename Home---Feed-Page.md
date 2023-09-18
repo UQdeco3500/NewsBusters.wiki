@@ -73,6 +73,17 @@ Overall, participants liked the second design more and all the favoured design e
 
 Based on these insights gathered from the user research, a high-fidelity prototype is produced exhibiting a similar layout design seen in design 2. 
 
+<p align="center">
+  <img width="747" alt="image" src="https://github.com/UQdeco3500/NewsBusters/assets/109856704/9e165b37-bfc8-42d0-981c-ee6d491b3945">
+</p>
+
+### Description 
+
+**Home 1 HF:** Depicts the landing page that the user will see when they first open the app. This shows the users all the trending authentic artwork that has been tested to be safe using our detection system. 
+
+**Home 2 HF:** This pop-up tab would appear when the users click on the 'comment' icon located at the top-right corner of the artwork. It will try to connect the users with other people who are also interested in discussing the artwork. Users have the option to click the 'X' icon located at the top-left corner to cancel the connection. 
+
+**Home 3 HF:** Once the user is successfully connected, they will need to slide the bar to begin the discussion with other connected users. They will still have the option to exit out of the discussion if they wish to. 
 
 
 

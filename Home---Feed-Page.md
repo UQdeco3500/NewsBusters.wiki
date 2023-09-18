@@ -10,7 +10,7 @@ Three low-fidelity prototypes were designed to test the overall layout of the 'H
 
 * Design 1: This design will showcase all the trending authentic artwork posts on a large scale (almost filling the entire screen)in a simplistic way. The interaction mode is a vertical scroll and users can participate in group discussions about the artwork by clicking the purple icon located at the bottom of each post.
 
-!img width="726" alt="image" src="[IMG_0404](https://github.com/UQdeco3500/NewsBusters/assets/109856704/cb67c956-b778-44b8-9d7a-e477c4736370)"
+![IMG_0404] img width="726" alt="image" src="https://github.com/UQdeco3500/NewsBusters/assets/109856704/cb67c956-b778-44b8-9d7a-e477c4736370"
 
 * Design 2: This design will display the trending authentic artwork in a reduced sizing where it shows how many posts are made on the day (this could be changed depending on what the users want to see). It also welcomes the user by saying 'Welcome Back' with the user's profile being on the side. Users will be able to participate in group discussions by clicking on the purple icon located on the top right corner of each 'card'.
 

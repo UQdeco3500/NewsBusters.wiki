@@ -132,7 +132,7 @@ Effected Stakeholders: People that regularly get vaccinations/care about their h
 
 Possible direction to head into: Help the public detect information that are posted by anti-vaccination activists so that they know the information posted online by this group is fake and unreliable.
 
-### Jacky - Topic: Health 
+### Jacky - Topic: Fake news about diseases
 
 Domain:
 

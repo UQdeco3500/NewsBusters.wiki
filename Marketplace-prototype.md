@@ -34,12 +34,15 @@ Overall, participants liked the first design more and all the favoured design el
 
 * Location-specific/awareness
 * High interactivity/connectivity among users
+* Clear indication
 
 #### Question 1 Results
 
 1. What do you like about design 1? 
 <p align="center">
   
+<img width="800" alt="Screen Shot 2023-09-19 at 5 44 01 pm" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/43ec70fa-b879-44d1-928c-d5a3621e2f3a">
+
 </p>
 
 #### Question 2 Results
@@ -47,6 +50,8 @@ Overall, participants liked the first design more and all the favoured design el
 2. What do you like about design 2? 
 <p align="center">
   
+<img width="800" alt="Screen Shot 2023-09-19 at 5 44 15 pm" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/4cb16704-6025-439e-8f3f-2ad4063bb6d9">
+
 </p>
 
 #### Question 3 Results
@@ -54,6 +59,8 @@ Overall, participants liked the first design more and all the favoured design el
 3. What do you like about design 3? 
 <p align="center">
   
+<img width="800" alt="Screen Shot 2023-09-19 at 5 44 34 pm" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/f00effca-d5e3-43b8-96e6-fda1cc302899">
+
 </p>
 
 #### Question 4 Results
@@ -61,11 +68,13 @@ Overall, participants liked the first design more and all the favoured design el
 4. Which design do you like the most as a 'Home/feed page' for an application?
 <p align="center">
   
+<img width="800" alt="Screen Shot 2023-09-19 at 5 44 52 pm" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/e1f972cb-3255-44ba-9622-b808e1062e52">
+
 </p>
 
 ## High-fidelity Prototype
 
-The following figures display the users' interaction flow:
+The following figures illustrate the users' interaction flow:
  
 <img width="1105" alt="Screen Shot 2023-09-18 at 3 50 18 pm" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/0fdb4bba-710d-45c2-b549-6f0ca70cea3a">
 

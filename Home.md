@@ -12,7 +12,7 @@ Welcome to our wiki page! Our chosen domain is fake news and we are specifically
 
 > LaiSan (Regina) Ho, [44888882] ([reginassss](https://github.com/Reginassss)) 
 
-> Rico, [student number] (github link) 
+> Yixuan(Rico) Xie, [46063544] ([Supreme7X](https://github.com/Supreme7X)) 
 
 ## Stand-up 1
 ### Findings

@@ -6,7 +6,7 @@ Welcome to our wiki page! Our chosen domain is fake news and we are specifically
 
 > Yin (Alice) Fang, 46989288 ([aalice23](https://github.com/aalice23))
 
-> Jacky Cao, [student number] (github link) 
+> Jacky Cao, 46987435 ([jjacky17](https://github.com/jjacky17)) 
 
 > Kevin Kao, [student number] (github link) 
 

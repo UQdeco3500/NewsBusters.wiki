@@ -14,5 +14,8 @@ I designed three different low-fidelity prototypes based on our research directi
 ## User Testing
 
 # High-fidelity Prototype
+The high-fidelity prototype below shows how users interact with this feature.
+![ImageUpload_HF](https://github.com/UQdeco3500/NewsBusters/blob/main/ImageUpload_HF.png)
 
 # Description
+First, users can click directly from the bottom of the app's main page to enter the image upload page. When users have doubts about the authenticity of a work of art, they can upload an image by clicking on the icon. At this time, the user can choose to take a photo on the spot, select it from the photo album, or select a photo from the file on the phone. Meanwhile, users can also cancel uploading photos and browse other pages of the app. When a user uploads a photo, the app's background system will begin to detect the photo uploaded by the user through feature capture and database comparison. After the inspection is completed, our app will give a percentage of whether it is genuine for users to make further judgments. This prevents users from being deceived by fake artwork while protecting the originality of the artist's work. In addition, users can also view the results of previously identified works by viewing historical records.

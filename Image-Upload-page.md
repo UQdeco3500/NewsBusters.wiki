@@ -27,12 +27,15 @@ In conclusion, the participants liked the second design more. They believed that
 **Question 1 Results**
 > 1. What do you think of the first design?
 ![A1](https://github.com/UQdeco3500/NewsBusters/blob/main/R1.png)
+
 **Question 2 Results**
 > 2. What do you think of the second design?
 ![A2](https://github.com/UQdeco3500/NewsBusters/blob/main/R2.png)
+
 **Question 3 Results**
 > 3. What do you think of the third design?
 ![A3](https://github.com/UQdeco3500/NewsBusters/blob/main/R3.png)
+
 **Question 4 Results**
 > 4. Which design do you think best fits our application?
 ![A4](https://github.com/UQdeco3500/NewsBusters/blob/main/R4.png)

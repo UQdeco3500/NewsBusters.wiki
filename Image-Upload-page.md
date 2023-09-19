@@ -3,7 +3,7 @@ The image upload feature is the main feature of this app. It exists to help user
 
 # Low Fidelity Prototype
 I designed three different low-fidelity prototypes based on our research directions, and conducted user testing to collect corresponding feedback, so as to produce subsequent high-fidelity prototypes that meet user needs.
-
+![ImageUpload_LF](https://github.com/UQdeco3500/NewsBusters/blob/main/ImageUpload_LF.png)
 ## User Testing
 
 # High-fidelity Prototype

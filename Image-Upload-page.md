@@ -23,17 +23,18 @@ By asking participants what they like about each design, we can develop our high
 
 ### Test Plan Results
 In conclusion, the participants liked the second design more. They believed that the elements in the design that attracted them more were the simple interface design, excellent font design and clear functional page layout. However, they mentioned that although the design of the page looks good, it may lack innovation. Therefore, when we subsequently develop high-fidelity prototypes, we should focus on whether our page design is innovative enough and whether it can attract users to interact with our product interface.
+
 **Question 1 Results**
-1. What do you think of the first design?
+> 1. What do you think of the first design?
 ![A1](https://github.com/UQdeco3500/NewsBusters/blob/main/R1.png)
 **Question 2 Results**
-2. What do you think of the second design?
+> 2. What do you think of the second design?
 ![A2](https://github.com/UQdeco3500/NewsBusters/blob/main/R2.png)
 **Question 3 Results**
-3. What do you think of the third design?
+> 3. What do you think of the third design?
 ![A3](https://github.com/UQdeco3500/NewsBusters/blob/main/R3.png)
 **Question 4 Results**
-4. Which design do you think best fits our application?
+> 4. Which design do you think best fits our application?
 ![A4](https://github.com/UQdeco3500/NewsBusters/blob/main/R4.png)
 
 # High-fidelity Prototype

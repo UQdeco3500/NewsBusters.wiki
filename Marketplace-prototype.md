@@ -14,9 +14,57 @@ Three different low-fidelity prototypes were designed and tested to gather user 
 
 * Design 3: While in our third design, artworks will be displayed in list view. It allows users to preview more artworks at the same time. Besides, it was set to be more space for artist descriptions. It could help users to know more about the artists. 
 
-### Low-fidelity Prototype User Testing Results 
 
-Based on the user testing results, the first design of the low-fidelity prototype was favourited. Thus this design was used to develop a high fidelity prototype to use for future user testing. 
+## Test Plan 
+
+Using the low-fidelity prototypes above, a survey was conducted with the purpose of gathering user opinions on their preferred layout to make design decisions for the high-fidelity prototype. Six people participated in the survey. The following questions were asked: 
+
+1. What do you like about design 1? 
+2. What do you like about design 2? 
+3. What do you like about design 3? 
+4. Which design do you like the most as a 'Marketplace' for an application?
+
+By asking participants what they liked about each design, we could combine all the good design elements together to develop a high-fidelity prototype. 
+
+### Test Plan Results
+
+### Summary
+
+Overall, participants liked the first design more and all the favoured design elements from each design can be summarised below: 
+
+* Location-specific
+* Showing more artwork at once increases positive browsing experience 
+* Reminder of updates is a good feature to incorporate
+* Overlay of the 'comment' icon is good 
+
+
+#### Question 1 Results
+
+1. What do you like about design 1? 
+<p align="center">
+  
+</p>
+
+#### Question 2 Results
+
+2. What do you like about design 2? 
+<p align="center">
+  
+</p>
+
+#### Question 3 Results
+
+3. What do you like about design 3? 
+<p align="center">
+  
+</p>
+
+#### Question 4 Results
+
+4. Which design do you like the most as a 'Home/feed page' for an application?
+<p align="center">
+  
+</p>
 
 ## High-fidelity Prototype
 

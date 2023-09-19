@@ -1,4 +1,4 @@
-**Issues and changes to plans**
+## Issues and changes to plans
 
 Following the design proposal, the team received feedback which caused us to alter the direction of the project. Feedback included:
 
@@ -10,11 +10,9 @@ Subsequently, the team decided to individually research a sub-category of fake n
 
 We decided to go with Regina's pitch, however made some slight changes upon discussing with one another. Regina's initial idea was to focus on AI-generated content as it is relevant. However, we collectively felt as though this was still too broad and hence, we brainstormed on social groups which are directly impacted by the generation of AI content. This led to the target audience of artists and consumers of art (physically and digitally) as they are in direct competition with AI art which impacts the authenticity and validation of art.
 
-**Appendix**
+## Appendix 
 
-Kevin
-
-Health
+### Kevin - Topic: Health
 
 How does health fake news come from?
 
@@ -28,7 +26,7 @@ Stakeholder: Health Educators
 
 Cases: Zika virus
 
-Insights:
+### Insights:
 
 Three categories of fake news (1) misleading content describes news stories that inaccurately use information to frame an issue or an individual (2) false connection is the mismatch between headline and content, where the content may be accurate but the headline is deceiving; and (3) fabricated content indicates material that is completely fake and not backed by evidence
 
@@ -62,9 +60,7 @@ This includes the political economy of fake news, the effects of fake news on me
 
 The small, disloyal fake news audience: The role of audience availability in fake news consumption
 
-Regina
-
-Topic: AI-generated fake news
+### Regina - Topic: AI-generated fake news
 
 Intro:
 
@@ -116,9 +112,7 @@ deepFake detector: detect AI face-swap
 
 Target audience: Teenager,
 
-Alice
-
-Topic: Vaccine Fake News
+### Alice - Topic: Vaccine Fake News
 
 Real-life case study: How anti-vaxxers target grieving moms and turn them into crusaders against vaccines
 

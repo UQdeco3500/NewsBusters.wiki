@@ -8,7 +8,7 @@ Welcome to our wiki page! Our chosen domain is fake news and we are specifically
 
 > Jacky Cao, 46987435 ([jjacky17](https://github.com/jjacky17)) 
 
-> Wei-Cheng(Kevin) Kao, 47265019 ([Kao1126]https://github.com/Kao1126) 
+> Wei-Cheng(Kevin) Kao, 47265019 ([Kao1126](https://github.com/Kao1126))
 
 > LaiSan (Regina) Ho, [44888882] ([reginassss](https://github.com/Reginassss)) 
 

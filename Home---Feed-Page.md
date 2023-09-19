@@ -83,7 +83,7 @@ Based on these insights gathered from the user research, a high-fidelity prototy
 
 **Home 2 HF:** This pop-up tab would appear when the users click on the 'comment' icon located at the top-right corner of the artwork. It will try to connect the users with other people who are also interested in discussing the artwork. Users have the option to click the 'X' icon located at the top-left corner to cancel the connection. 
 
-**Home 3 HF:** Once the user is successfully connected, they will need to slide the bar to begin the discussion with other connected users. They will still have the option to exit out of the discussion if they wish to. 
+**Home 3 HF:** Once the user is successfully connected, they will need to slide the bar to begin the discussion with other connected users. They will still have the option to exit out of the discussion if they wish to. This page will also show the users how many people are active on the chat to increase user awareness. 
 
 
 

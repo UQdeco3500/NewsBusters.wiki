@@ -1,4 +1,4 @@
-# Feature Description
+# Page Description
 
 This feature will show users all the credible artwork that has been detected to be safe/non-AI generated and facilitate an online environment where users can discuss the artworks that they are interested in. The purpose of incorporating this feature is to create an authentic space where users can browse artwork content without being worried and sceptical of the content shown. 
 

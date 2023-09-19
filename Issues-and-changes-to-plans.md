@@ -3,7 +3,7 @@
 Following the design proposal, the team received feedback which caused us to alter the direction of the project. Feedback included:
 
 1. Our target audience was too broad – A tutor advised us to consider narrowing the scope of the intended users by factors such as characteristics (e.g. people who are interested in \_\_\_\_\_\_ or people conscious about \_\_\_\_\_\_\_), age (tutor said this a bit of a weak method to narrow down scope so we should avoid this) and location (e.g. only in one country due to cultural differences – their example was the diversity of sources within different countries).
-2. The domain itself is too broad – Fake news despite being niche, is still a widely covered domain as it encapsulates many sub-categories of news topics. They said to consider narrowing down on the domain of fake news to one of these sub-categories which will in turn automatically narrow down the target audience as well. Their examples were fake news in nutrition and politics.
+2. The domain itself is too broad – Fake news despite being niche, is still a widely covered domain as it encapsulates many sub-categories of news topics. They said to consider narrowing down the domain of fake news to one of these sub-categories which will in turn automatically narrow down the target audience as well. Their examples were fake news in nutrition and politics.
 3. The problem space does not align with the needs and wants of the target audience – The tutor mentioned how the problem of fake news may not matter to social media accounts with large platforms as they value their viewer retention and interaction more than spreading the truth – hence the tutor recommended us to try and target the social media consumers – by educating them and mitigating impacts.
 
 Subsequently, the team decided to individually research a sub-category of fake news as a method to narrow down the scope of the project. We made a strong effort to ensure the problem within the sub-category of fake news aligned with the desires of the target audience. We then pitched our findings to one another. All our individual findings can be found in the appendix section.
@@ -26,7 +26,7 @@ Stakeholder: Health Educators
 
 Cases: Zika virus
 
-### Insights:
+Insights:
 
 Three categories of fake news (1) misleading content describes news stories that inaccurately use information to frame an issue or an individual (2) false connection is the mismatch between headline and content, where the content may be accurate but the headline is deceiving; and (3) fabricated content indicates material that is completely fake and not backed by evidence
 
@@ -132,7 +132,7 @@ Effected Stakeholders: People that regularly get vaccinations/care about their h
 
 Possible direction to head into: Help the public detect information that are posted by anti-vaccination activists so that they know the information posted online by this group is fake and unreliable.
 
-Jacky
+### Jacky - Topic: Health 
 
 Domain:
 
@@ -160,9 +160,7 @@ Insights:
 - Said they trust reputable sources but find it hard to recognise on social media especially
 - Worried about consequences from acting on misinformation regarding diseases
 
-Yixuan Xie
-
-Topic: Phishing Fake News
+### Yixuan Xie - Topic: Phishing Fake News
 
 Intro
 

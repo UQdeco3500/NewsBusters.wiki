@@ -12,6 +12,29 @@ I designed three different low-fidelity prototypes based on our research directi
 * Design 3: For this design, I used the area block design method. By combining simple blocks, I achieved the purpose of keeping the interface simple and in line with the user's aesthetics. Moreover, I use a combination of text content to simply point out the usefulness of our feature for users. This will better help users interact with this page.
 
 ## User Testing
+### Test Plan
+We used the above-mentioned low-fidelity prototype to conduct user surveys in the form of questionnaires and interviews. The purpose was to clarify user preferences and further understand their specific needs for this function, so as to create a high-fidelity prototype that better meets user needs.
+A total of 6 people participated in the survey this time. The questions in this survey are as follows:
+1. What do you think of the first design?
+2. What do you think of the second design?
+3. What do you think of the third design?
+4. Which design do you think best fits our application?
+By asking participants what they like about each design, we can develop our high-fidelity prototypes based on the most realistic user needs.
+
+### Test Plan Results
+In conclusion, the participants liked the second design more. They believed that the elements in the design that attracted them more were the simple interface design, excellent font design and clear functional page layout. However, they mentioned that although the design of the page looks good, it may lack innovation. Therefore, when we subsequently develop high-fidelity prototypes, we should focus on whether our page design is innovative enough and whether it can attract users to interact with our product interface.
+**Question 1 Results**
+1. What do you think of the first design?
+![A1](https://github.com/UQdeco3500/NewsBusters/blob/main/R1.png)
+**Question 2 Results**
+2. What do you think of the second design?
+![A2](https://github.com/UQdeco3500/NewsBusters/blob/main/R2.png)
+**Question 3 Results**
+3. What do you think of the third design?
+![A3](https://github.com/UQdeco3500/NewsBusters/blob/main/R3.png)
+**Question 4 Results**
+4. Which design do you think best fits our application?
+![A4](https://github.com/UQdeco3500/NewsBusters/blob/main/R4.png)
 
 # High-fidelity Prototype
 The high-fidelity prototype below shows how users interact with this feature.

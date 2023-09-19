@@ -1,6 +1,6 @@
 # Welcome to the NewsBusters Wiki!
 
-Welcome to our wiki page! Our chosen domain is fake news and we are specifically focusing on helping others with detecting AI-generated art online. We intend to create an application that will include the functionality of accurately detecting AI-generated art whilst incorporating social and mobile design components. Our target audience is artists, people who are interested in buying art and people who regularly consume art content on social media. In this space, you will be able to see research findings and the development of our features after each standup. 
+Welcome to our wiki page! Our chosen domain is fake news and we are specifically focusing on helping others with detecting AI-generated art online. We intend to create an application that will give users a space where they can freely browse non-AI art content without feeling sceptical. It would include the functionality of accurately detecting AI-generated art whilst incorporating social and mobile design components. Our target audience is artists, people who are interested in buying art and people who regularly consume art content on social media. In this space, you will be able to see research findings and the development of our features after each standup. 
 
 **Team Members**
 

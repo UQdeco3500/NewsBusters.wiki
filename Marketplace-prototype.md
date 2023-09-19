@@ -32,11 +32,8 @@ By asking participants what they liked about each design, we could combine all t
 
 Overall, participants liked the first design more and all the favoured design elements from each design can be summarised below: 
 
-* Location-specific
-* Showing more artwork at once increases positive browsing experience 
-* Reminder of updates is a good feature to incorporate
-* Overlay of the 'comment' icon is good 
-
+* Location-specific/awareness
+* High interactivity/connectivity among users
 
 #### Question 1 Results
 

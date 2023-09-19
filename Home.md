@@ -10,7 +10,7 @@ Welcome to our wiki page! Our chosen domain is fake news and we are specifically
 
 > Kevin Kao, [student number] (github link) 
 
-> LaiSan (Regina) Ho, [44888882] ([reginassss(https://github.com/Reginassss)) 
+> LaiSan (Regina) Ho, [44888882] ([reginassss](https://github.com/Reginassss)) 
 
 > Rico, [student number] (github link) 
 

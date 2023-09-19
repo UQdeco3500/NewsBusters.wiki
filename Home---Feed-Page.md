@@ -40,6 +40,7 @@ Overall, participants liked the second design more and all the favoured design e
 * Reminder of updates is a good feature to incorporate
 * Overlay of the 'comment' icon is good 
 
+
 #### Question 1 Results
 
 1. What do you like about design 1? 
@@ -71,12 +72,17 @@ Overall, participants liked the second design more and all the favoured design e
 
 ## High-fidelity Prototype
 
-Based on these insights gathered from the user research, a high-fidelity prototype is produced exhibiting a similar layout design seen in design 2. 
+Based on these insights gathered from the user research, a high-fidelity prototype is produced exhibiting a similar layout design seen in design 2. All the designs made were closely discussed with the team and some further adjustments were made. 
+
+* Home 1 HF will show authentic art based on the location that the user selects in the filter instead of showing posts based on times like today, this month, this year etc. 
+
+* Home 4 HF will show who exactly is on the chat when the "3 people" button is clicked so the users will be aware of who is on the discussion page. 
+
+After considering all the recommendations obtained from survey results and team discussions, the below high-fidelity prototype was made
 
 <p align="center">
   <img width="747" alt="image" src="https://github.com/UQdeco3500/NewsBusters/assets/109856704/5cb931b8-aa26-4c79-b5c5-36f87ef441cf">
 </p>
-
 
 ### Description 
 

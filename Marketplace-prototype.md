@@ -1,4 +1,4 @@
-## Feature Description 
+## Page Description 
 Marketplace is an essential feature of this application. It will show authentic art pieces based on users' current geo-location and it aims to build local relevance and connection between art lovers, discovering local artists and preserving the monetary value of artworks. Research and interviews revealed that people tend to spend money on human-made art; however, it is difficult for them to distinguish between AI-generated and human-made artworks. It causes substantial copyright infringements and discourages artists from making artwork. Thus, this feature was created to facilitate an authentic space for users to browse trustworthy artworks made by local artists, and give credit to the work made by artists. 
 
 ## Low Fidelity Prototype

@@ -27,3 +27,21 @@ Welcome to our wiki page! Our chosen domain is fake news and we are specifically
 * [Marketplace Page](https://github.com/UQdeco3500/NewsBusters/wiki/Marketplace-prototype)
 * [Home/Feed Page](https://github.com/UQdeco3500/NewsBusters/wiki/Home---Feed-Page)
 * [ImageUpload Page](https://github.com/UQdeco3500/NewsBusters/wiki/Image-Upload-page)
+
+## Stand-up 1 Feedback
+
+The main key takeaways from the tutor's feedback can be summarised below: 
+
+* On the 'Marketplace' page, showing the users the location of the artist's artwork is not very considerate and intrudes on the artist's privacy. 
+
+* On top of using low-fidelity prototypes to test UI, it should also be used to test the functionality of the app
+
+### Future Plans 
+
+To address the issues mentioned in the tutors feedback, the team will make the following changes:
+
+* The 'Marketplace' page will change to a 'Gallery Finder' page which will inform the users about public gallery locations where they can view authentic artwork in person or through their website. The purpose of this page is to help promote authentic artwork based on users' location so they can also view art in person. 
+
+* The team will re-do low-fidelity prototyping testing, specifically focusing on testing to see if users are able to fulfil the experience that we want to deliver. The data collected will be used to produce a high-fidelity prototype which will further test the functionality of the app. 
+
+

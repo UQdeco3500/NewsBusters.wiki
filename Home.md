@@ -16,11 +16,11 @@ Welcome to our wiki page! Our chosen domain is fake news and we are specifically
 
 ## Stand-up 1
 ### Stand-up 1 findings
-* [Literature Findings](https://github.com/UQdeco3500/NewsBusters/wiki/Literature-Review-and-Insights)
-* [Interview Insights](https://github.com/UQdeco3500/NewsBusters/wiki/Interviews)
+* [Literature Findings](https://github.com/UQdeco3500/NewsBusters/wiki/2.Literature-Review-and-Insights)
+* [Interview Insights](https://github.com/UQdeco3500/NewsBusters/wiki/3.Interviews)
 
 ### Concept Idea
-* [Idea Change](https://github.com/UQdeco3500/NewsBusters/wiki/Issues-and-changes-to-plans)
+* [Idea Change](https://github.com/UQdeco3500/NewsBusters/wiki/7.-Issues-and-changes-to-plans)
 * [Concept Ideation](https://github.com/UQdeco3500/NewsBusters/wiki/1.-Concept-Ideation)
 
 ### App Pages 

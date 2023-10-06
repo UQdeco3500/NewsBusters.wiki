@@ -24,8 +24,8 @@ Welcome to our wiki page! Our chosen domain is fake news and we are specifically
 * [Concept Ideation](https://github.com/UQdeco3500/NewsBusters/wiki/1.-Concept-Ideation)
 
 ### App Pages 
+* [Home Page](https://github.com/UQdeco3500/NewsBusters/wiki/4.Home---Feed-Page)
 * [Gallery Page](https://github.com/UQdeco3500/NewsBusters/wiki/5.-Gallery-prototype)
-* [Home/Feed Page](https://github.com/UQdeco3500/NewsBusters/wiki/Home---Feed-Page)
 * [AI detection Page](https://github.com/UQdeco3500/NewsBusters/wiki/6.-AI-Detection-Page)
 
 ## Stand-up 1 Feedback

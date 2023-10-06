@@ -15,7 +15,7 @@ Welcome to our wiki page! Our chosen domain is fake news and we are specifically
 > Yixuan(Rico) Xie, [46063544] ([Supreme7X](https://github.com/Supreme7X)) 
 
 ## Stand-up 1
-### Findings
+### Stand-up 1 findings
 * [Literature Findings](https://github.com/UQdeco3500/NewsBusters/wiki/Literature-Review-and-Insights)
 * [Interview Insights](https://github.com/UQdeco3500/NewsBusters/wiki/Interviews)
 
@@ -43,5 +43,22 @@ To address the issues mentioned in the tutors feedback, the team will make the f
 * The 'Marketplace' page will change to a 'Gallery Finder' page which will inform the users about public gallery locations where they can view authentic artwork in person or through their website. The purpose of this page is to help promote authentic artwork based on users' location so they can also view art in person. 
 
 * The team will re-do low-fidelity prototyping testing, specifically focusing on testing to see if users are able to fulfil the experience that we want to deliver. The data collected will be used to produce a high-fidelity prototype which will further test the functionality of the app. 
+
+## Stand-up 2 
+
+After attending studio in Week 10, the team realised that the social components that we have in our current idea are not the right fit for the social and mobile computing context. Therefore, the team has collectively decided to revise the idea. 
+ 
+The current social feature that the app has is a discussion page where users will be able to connect with others and chat about an artwork that has passed the AI-art detection. However, the "discussion/chat" function is not a social computing feature as it does not enhance the intended social experience within the application. Consequently, a second round of interviews will need to be conducted to find out what social experience people would want when participating in real-life gallery exhibits.  
+
+### Existing app feature progress 
+* Updates and refinement for existing features are documented in the above Stand-up 1 "App Pages" links
+
+### Findings
+
+* Round 2 interview Results 
+* Round 2 interview insights 
+
+### New features
+
 
 

@@ -58,7 +58,9 @@ The current social feature that the app has is a discussion page where users wil
 * Round 2 interview Results 
 * Round 2 interview insights 
 
-### New features
+### New Pages 
+
+* [Live Artwork Engagement Page ](https://github.com/UQdeco3500/NewsBusters/wiki/8.-Live-artwork-engagement-page)
 
 
 

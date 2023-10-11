@@ -55,8 +55,7 @@ The current social feature that the app has is a discussion page where users wil
 
 ### Findings
 
-* Round 2 interview Results 
-* Round 2 interview insights 
+* [Interview Insights (Round 2) ](https://github.com/UQdeco3500/NewsBusters/wiki/9.-Interview-insights-(Round-2))
 
 ### New Pages 
 

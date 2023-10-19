@@ -4,7 +4,7 @@ To test the final version of our application, users were asked to explore the ap
 
 1. Does the system successfully allow you to engage in social interactions? How so?
 2. How effectively do you think the system caters for user’s desired/ undesired social interaction?
-3. How effectively does the system communicate the activity of other’s?
+3. How effectively does the system communicate the activity of others?
 4. How effectively does the system consider and incorporate the physical location of a user?
 5. Do you have any improvements regarding the social features of the system?
 6. Do you have any improvements regarding the location features of the system?
@@ -23,14 +23,13 @@ In conclusion, this interviewee can easily identify the social and mobile comput
 
 Interview 4: 
 
-This interviewee also believed both the social and mobile computing aspects of the app were clearly communicated and it was easy to identify. They liked how the app allows you to see who is active on the live page and they liked how the galleries displayed are catered to their location. For improvements, they suggested information about how to get to the gallery and they wish to have an option that gives the user the option to make their profiles public or private when uploading on the live feature.
+This interviewee also believed both the social and mobile computing aspects of the app were clearly communicated and it was easy to identify. They liked how the app allows you to see who is active on the live page and they liked how the galleries displayed are catered to their location. For improvements, they suggested information about where the artwork posted is located (same as interviewee 1) and they wish to have an option that gives the user the option to make their profiles public or private when uploading on the live feature.
 
 ## Key Takeaways: 
 
 * Improvements in the social feature (live page) that allows users to see who else liked the same artwork as they did
 * Give the user options (going public or private) when uploading their favourite artwork
 * Provide links to the official gallery website so the users can find out more information about the gallery themselves 
-* Provide navigation help to the gallery externally - input the location in Google Maps
 * Provide a map of the gallery and indicate where certain artworks are placed in the gallery
 
 

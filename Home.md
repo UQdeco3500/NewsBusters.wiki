@@ -74,5 +74,6 @@ The feedback obtained from stand-up two was the recommendations to prepare our t
 * Taking this valuable feedback from the tutors the future steps will be working on integrating the code so that it can be accessed through a mobile device. 
 * We will also be using our high-fidelity prototype to conduct user testing with the aim of finding out if people can identify the social and mobile computing features in our app. 
 * Based on the user testing feedback, final changes will be made and this will be reflected in the final proof of concept design. 
+* We will also work on the design overview and make promotional materials to prepare for the tradeshow in week 13. 
 
 

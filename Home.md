@@ -61,5 +61,18 @@ The current social feature that the app has is a discussion page where users wil
 
 * [Live Artwork Engagement Page ](https://github.com/UQdeco3500/NewsBusters/wiki/8.-Live-artwork-engagement-page)
 
+## Stand-up 2 Feedback
+
+The feedback obtained from stand-up two was the recommendations to prepare our team for the tradeshow in week 13. The feedback suggested the team to: 
+
+* Since our intended use of the app is on a mobile device, it was recommended that we implement the code onto the phone (because that is a different experience than using it on a computer) 
+* Maybe have images of artworks on the tradeshow so people can pretend to take photos of the artwork to participate in the live feature. 
+* When presenting try to tell a narrative - why these features work together/how do they work together
+
+### Future plans
+
+* Taking this valuable feedback from the tutors the future steps will be working on integrating the code so that it can be accessed through a mobile device. 
+* We will also be using our high-fidelity prototype to conduct user testing with the aim of finding out if people can identify the social and mobile computing features in our app. 
+* Based on the user testing feedback, final changes will be made and this will be reflected in the final proof of concept design. 
 
 

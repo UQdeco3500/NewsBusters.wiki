@@ -51,6 +51,7 @@ After attending studio in Week 10, the team realised that the social components 
 The current social feature that the app has is a discussion page where users will be able to connect with others and chat about an artwork that has passed the AI-art detection. However, the "discussion/chat" function is not a social computing feature as it does not enhance the intended social experience within the application. Consequently, a second round of interviews will need to be conducted to find out what social experience people would want when participating in real-life gallery exhibits.  
 
 ### Existing app feature progress 
+
 * Updates and refinement for existing features are documented in the above Stand-up 1 "App Pages" links
 
 ### Findings
@@ -75,5 +76,19 @@ The feedback obtained from stand-up two was the recommendations to prepare our t
 * We will also be using our high-fidelity prototype to conduct user testing with the aim of finding out if people can identify the social and mobile computing features in our app. 
 * Based on the user testing feedback, final changes will be made and this will be reflected in the final proof of concept design. 
 * We will also work on the design overview and make promotional materials to prepare for the tradeshow in week 13. 
+
+## Week 12 - Prior to Tradeshow
+
+### Findings
+* [High-fidelity user testing results](https://github.com/UQdeco3500/NewsBusters/wiki/High-fidelity-prototype-interview)
+
+### Existing app feature progress 
+* Final high-fidelity prototypes are produced and can be accessed by visiting each app page links
+
+### Promotional materials
+* Poster 
+* Information sheets
+
+
 
 

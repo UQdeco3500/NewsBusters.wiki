@@ -86,8 +86,8 @@ The feedback obtained from stand-up two was the recommendations to prepare our t
 * Final high-fidelity prototypes are produced and can be accessed by visiting each app page links
 
 ### Promotional materials
-* [Poster](https://drive.google.com/file/d/1O_P2di23Mku0RMrKMcudTIyuAAY_bVpp/view)
-* Information sheets
+* [Poster](https://drive.google.com/file/d/1ljAMzKanmfqBwqMBwAruGtu2nvQyxl3d/view?usp=drive_link)
+* [Information Sheets](https://drive.google.com/file/d/1O_P2di23Mku0RMrKMcudTIyuAAY_bVpp/view)
 
 
 

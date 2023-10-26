@@ -72,6 +72,6 @@ Build the SQL database through docker-compose.yml by docker
 
     node backend/server.js
 
-### Access to our application through localhost
+## Access to our application through localhost
 
 [localhost](http://localhost:8080/home.html)

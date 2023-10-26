@@ -58,7 +58,7 @@ This is the tutorial to instruct the users how to develop our project on their o
     unzip NewsBusters
     cd NewsBusters
 
-### Build the SQL database
+### Set up the environment through Docker
 Build the SQL database through docker-compose.yml by docker
 
     docker-compose -d docker-compose.yml up -d

@@ -86,7 +86,7 @@ The feedback obtained from stand-up two was the recommendations to prepare our t
 * Final high-fidelity prototypes are produced and can be accessed by visiting each app page links
 
 ### Promotional materials
-* Poster 
+* [Poster](file:///Users/alicefang/Desktop/2023%20SEMESTER%202/DECO3500/DECO3500%20Poster.pdf)
 * Information sheets
 
 

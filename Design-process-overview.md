@@ -1,6 +1,5 @@
-
-# Summary:
-Artificial Intelligence has shown popularity in media generation. However, there is increasing concern that AI-generated art impacts artists' creativity. For example, people use AI-generated art to win competitions which raises the concern of fairness and implies a substantial effect of limiting authentic artists’ contributions. Moreover, issues were discovered within the art community which entails the desire for social interactions during art viewing. Therefore, this application will aim to address both issues by providing an AI-free digital platform for art lovers, to facilitate an authentic art community between artists. It also promotes in-person galleries so they can view authentic art in a physical space whilst fostering social interactions. This application consists of four main features including AI detection, gallery discovery, authentic art showcasing and live social interaction during exhibitions. 
+# Summary
+Artificial Intelligence has shown popularity in media generation. However, there is increasing concern that AI-generated art impacts artists' creativity. For example, people use AI-generated art to win competitions which raises the concern of fairness and implies a substantial effect of limiting authentic artists’ contributions. Moreover, issues were discovered within the art community which entails the desire for social interactions during art viewing. Therefore, this application will aim to address both issues by providing an AI-free digital platform for art lovers to facilitate an authentic art community between artists. It also promotes in-person galleries so they can view authentic art in a physical space whilst fostering social interactions. This application consists of four main features, including AI detection, gallery discovery, authentic art showcasing, and live social interaction during exhibitions. 
 
 # Process
 In our pursuit of establishing an AI-free platform, we initiated an initial interview phase to uncover potential challenges and insights. The results of these interviews led us to identify the central concept: the ability to differentiate between AI-generated and authentic art, preserving the inherent value of the latter. As a result, our first proposal revolves around the development of an AI-generated art detection system integrated with an authentic art marketplace, designed to fulfil user needs. However, we must also consider how to uphold these values while integrating social and mobile concepts. The following components were initially envisioned:
@@ -26,3 +25,53 @@ Live exhibition: People can take photos of their favourite art during the exhibi
 
 # Contribution
 <img width="713" alt="Screen Shot 2023-10-26 at 2 53 02 pm" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/a06ddb06-ed45-4d0f-ad5d-807d506b69ce">
+
+# Readme File
+This is the tutorial to instruct the users how to develop our project on their own device.
+
+## Getting Started
+ 
+### Install Docker
+
+    sudo apt-get update
+    sudo apt-get install docker.io -y
+    sudo groupadd docker
+    sudo usermod -aG docker $USER
+    newgrp docker 
+
+### Install Node.js and npm
+[Reference](https://kinsta.com/blog/how-to-install-node-js/#how-to-install-nodejs-on-linux)
+
+    sudo apt install curl
+    curl -fsSL https://deb.nodesource.com/setup_14.x | sudo -E bash -
+    sudo apt-get install -y nodejs
+    Node --version
+    npm --version
+
+### Install unzip
+
+    sudo apt install unzip
+    
+### Clone our project
+
+    git clone https://github.com/UQdeco3500/NewsBusters.git
+    unzip NewsBusters
+    cd NewsBusters
+
+### Build the SQL database
+Build the SQL database through docker-compose.yml by docker
+
+    docker-compose -d docker-compose.yml up -d
+
+### Update library
+
+    npm i mysql2@2.3.3
+    sudo npm i -g forever
+
+### Set up and check server
+
+    node backend/server.js
+
+### Access to our application through localhost
+
+[localhost](http://localhost:8080/home.html)

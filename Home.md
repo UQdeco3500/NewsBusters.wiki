@@ -91,7 +91,8 @@ The feedback obtained from stand-up two was the recommendations to prepare our t
 * [High-fidelity user testing results](https://github.com/UQdeco3500/NewsBusters/wiki/High-fidelity-prototype-interview)
 
 ### Existing app feature progress 
-* Final high-fidelity prototypes are produced and can be accessed by visiting each app page links
+* Final high-fidelity prototypes are produced and can be accessed by visiting each page
+* You can also find our high-fidelity prototype [here](https://www.figma.com/file/X3cxit0V4bew3prgnnFfoo/DECO3500-Prototype?type=design&node-id=0%3A1&mode=design&t=mfDbQyWc0GhrUfYV-1)
 
 ### Promotional materials
 * [Poster](https://drive.google.com/file/d/1ljAMzKanmfqBwqMBwAruGtu2nvQyxl3d/view?usp=drive_link)

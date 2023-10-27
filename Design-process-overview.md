@@ -34,7 +34,7 @@ A detection system is able to distinguish between AI-generated art and human aut
 ### Home: 
 A home page will display artworks that have passed the AI detection test and will show ‘people’s choice’ artworks that are determined by voting in the live exhibition. The entry point of the live feature is on this page when users arrive at the exhibition.
 
-* [Home page] (https://github.com/UQdeco3500/NewsBusters/wiki/4.-Feed-Page`)
+* [Feed Page](https://github.com/UQdeco3500/NewsBusters/wiki/4.-Feed-Page)
 <img width="858" alt="Screen Shot 2023-10-27 at 10 22 02 am" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/801c7ab8-4811-4168-a2a9-2793c212a050">
 
 ### Live exhibition: 

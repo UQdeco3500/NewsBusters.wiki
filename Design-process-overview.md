@@ -28,7 +28,7 @@ This feature uses geolocation to offer users a link to join a live event when th
  
 ### AI detection: 
 A detection system is able to distinguish between AI-generated art and human authentic art. Artwork details will be provided, including the source artist, source name, and the estimated AI percentage. Users can choose to upload the tested artwork to the public feed page (which is the home page). 
-* [AI detection page] (https://github.com/UQdeco3500/NewsBusters/wiki/6.-AI-Detection-Page)
+* [AI detection page](https://github.com/UQdeco3500/NewsBusters/wiki/6.-AI-Detection-Page)
 <img width="881" alt="Screen Shot 2023-10-27 at 10 21 42 am" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/8b0969d0-c317-45f0-b4a5-5a9f5f122120">
 
 ### Home: 
@@ -40,13 +40,13 @@ A home page will display artworks that have passed the AI detection test and wil
 ### Live exhibition: 
 People can take photos of their favourite art during the exhibition and post them in real-time. The artwork size will expand depending on how many people have liked it. 
 
-* [Live exhibition page] (https://github.com/UQdeco3500/NewsBusters/wiki/8.-Live-artwork-engagement-page)
+* [Live exhibition page](https://github.com/UQdeco3500/NewsBusters/wiki/8.-Live-artwork-engagement-page)
 <img width="877" alt="Screen Shot 2023-10-27 at 10 22 53 am" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/464a13ed-09a5-4742-af28-53dec798f5da">
 
 ### Gallery discovery page: 
 A map page that shows the public gallery based on the user's geolocation. The live feature will be activated when people click on the ‘going’ button on this page.
 
-* [Gallery discovery page] (https://github.com/UQdeco3500/NewsBusters/wiki/5.-Gallery-prototype)
+* [Gallery discovery page](https://github.com/UQdeco3500/NewsBusters/wiki/5.-Gallery-prototype)
 <img width="757" alt="Screen Shot 2023-10-27 at 10 22 27 am" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/b410cbc1-054d-4d99-bd6a-d498a0f065d8">
 
 # Contribution

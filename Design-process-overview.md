@@ -8,6 +8,10 @@ In our pursuit of establishing an AI-free platform, we initiated an initial inte
 * Feed: A feed page resembling popular platforms like Instagram, where users can publish art that has passed the AI detection test, allowing for discussions and comments.
 * Marketplace: An AI-free marketplace dedicated to preserving the value of authentic art. It displays nearby authentic artwork available for purchase (based on the user’s geolocation), with artists being able to showcase their pieces and connect with potential buyers.
  
+<img width="720" alt="Screen Shot 2023-10-27 at 10 19 11 am" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/01c45ac2-d9cb-4341-b38c-9c024fc4b334">
+<img width="720" alt="Screen Shot 2023-10-27 at 10 19 37 am" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/88cc6215-b4fa-4e8e-8de0-9f58b1bb4b06">
+<img width="720" alt="Screen Shot 2023-10-27 at 10 19 49 am" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/045d75f4-65e5-4c41-8f9b-e5052a1c4752">
+
 Following the design of three low-fidelity prototypes, we conducted the first round of user testing. During subsequent stand-up discussions, our tutor raised a concern that some artists may be reluctant to disclose their precise location, potentially making the marketplace feature less desirable.
  
 Taking this valuable feedback into account, our focus has been switched to discovering the desired feature that could preserve the value of authentic art whilst facilitating an authentic art community. Our solution involves showcasing public galleries and exhibitions instead of specific private artwork locations. This adjustment ensures privacy while continuing to meet our objectives.

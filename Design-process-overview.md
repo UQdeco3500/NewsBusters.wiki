@@ -5,11 +5,15 @@ Artificial Intelligence has shown popularity in media generation. However, there
 In our pursuit of establishing an AI-free platform, we initiated an initial interview phase to uncover potential challenges and insights. The results of these interviews led us to identify the central concept: the ability to differentiate between AI-generated and authentic art, preserving the inherent value of the latter. As a result, our first proposal revolves around the development of an AI-generated art detection system integrated with an authentic art marketplace, designed to fulfil user needs. However, we must also consider how to uphold these values while integrating social and mobile concepts. The following components were initially envisioned:
  
 * AI detection: A detection system that is capable of distinguishing AI-generated art and human authentic art. Artwork details will be provided, including the source artist, source name, and the estimated AI percentage.
-* Feed: A feed page resembling popular platforms like Instagram, where users can publish art that has passed the AI detection test, allowing for discussions and comments.
-* Marketplace: An AI-free marketplace dedicated to preserving the value of authentic art. It displays nearby authentic artwork available for purchase (based on the user’s geolocation), with artists being able to showcase their pieces and connect with potential buyers.
- 
+
 <img width="720" alt="Screen Shot 2023-10-27 at 10 19 11 am" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/01c45ac2-d9cb-4341-b38c-9c024fc4b334">
+
+* Feed: A feed page resembling popular platforms like Instagram, where users can publish art that has passed the AI detection test, allowing for discussions and comments.
+
 <img width="720" alt="Screen Shot 2023-10-27 at 10 19 37 am" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/88cc6215-b4fa-4e8e-8de0-9f58b1bb4b06">
+
+* Marketplace: An AI-free marketplace dedicated to preserving the value of authentic art. It displays nearby authentic artwork available for purchase (based on the user’s geolocation), with artists being able to showcase their pieces and connect with potential buyers.
+
 <img width="720" alt="Screen Shot 2023-10-27 at 10 19 49 am" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/045d75f4-65e5-4c41-8f9b-e5052a1c4752">
 
 Following the design of three low-fidelity prototypes, we conducted the first round of user testing. During subsequent stand-up discussions, our tutor raised a concern that some artists may be reluctant to disclose their precise location, potentially making the marketplace feature less desirable.
@@ -23,9 +27,16 @@ According to the results, people mentioned social interaction was desired during
 This feature uses geolocation to offer users a link to join a live event when they are detected to be at the exhibition. Within this link, individuals can view and share their preferred artworks in real-time by capturing photos of their chosen pieces. To visually signify the popularity of artworks in real-time, the size of each artwork will expand based on the number of likes it receives. The final proof of concept consists of the following:
  
 * AI detection: A detection system is able to distinguish between AI-generated art and human authentic art. Artwork details will be provided, including the source artist, source name, and the estimated AI percentage. Users can choose to upload the tested artwork to the public feed page (which is the home page). 
+<img width="881" alt="Screen Shot 2023-10-27 at 10 21 42 am" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/8b0969d0-c317-45f0-b4a5-5a9f5f122120">
+
 * Home: A home page will display artworks that have passed the AI detection test and will show ‘people’s choice’ artworks that are determined by voting in the live exhibition. The entry point of the live feature is on this page when users arrive at the exhibition.
-Live exhibition: People can take photos of their favourite art during the exhibition and post them in real-time. The artwork size will expand depending on how many people have liked it. 
+<img width="858" alt="Screen Shot 2023-10-27 at 10 22 02 am" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/801c7ab8-4811-4168-a2a9-2793c212a050">
+
+* Live exhibition: People can take photos of their favourite art during the exhibition and post them in real-time. The artwork size will expand depending on how many people have liked it. 
+<img width="877" alt="Screen Shot 2023-10-27 at 10 22 53 am" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/464a13ed-09a5-4742-af28-53dec798f5da">
+
 * Gallery page: A map page that shows the public gallery based on the user's geolocation. The live feature will be activated when people click on the ‘going’ button on this page.
+<img width="757" alt="Screen Shot 2023-10-27 at 10 22 27 am" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/b410cbc1-054d-4d99-bd6a-d498a0f065d8">
 
 # Contribution
 <img width="713" alt="Screen Shot 2023-10-26 at 2 53 02 pm" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/a06ddb06-ed45-4d0f-ad5d-807d506b69ce">

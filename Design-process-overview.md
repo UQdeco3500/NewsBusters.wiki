@@ -28,6 +28,7 @@ This feature uses geolocation to offer users a link to join a live event when th
  
 ### AI detection: 
 A detection system is able to distinguish between AI-generated art and human authentic art. Artwork details will be provided, including the source artist, source name, and the estimated AI percentage. Users can choose to upload the tested artwork to the public feed page (which is the home page). 
+
 * [AI detection page](https://github.com/UQdeco3500/NewsBusters/wiki/6.-AI-Detection-Page)
 <img width="881" alt="Screen Shot 2023-10-27 at 10 21 42 am" src="https://github.com/UQdeco3500/NewsBusters/assets/105095935/8b0969d0-c317-45f0-b4a5-5a9f5f122120">
 

@@ -2,9 +2,13 @@
 
 Welcome to our wiki page! Our chosen domain is fake news and we are specifically focusing on helping others with detecting AI-generated art online. To find out more details about our project please visit: 
 
-* [Design Overview](https://github.com/UQdeco3500/NewsBusters/wiki/3.-Design-Process-Overview)
-* 
+> [Design Overview](https://github.com/UQdeco3500/NewsBusters/wiki/3.-Design-Process-Overview)
 
+> [Ethical Considerations ](https://github.com/UQdeco3500/NewsBusters/wiki/4.-Ethical-Considerations)
+
+> [Poster](https://drive.google.com/file/d/1ljAMzKanmfqBwqMBwAruGtu2nvQyxl3d/view?usp=drive_link)
+
+> [Information Sheets](https://drive.google.com/file/d/1O_P2di23Mku0RMrKMcudTIyuAAY_bVpp/view)
 
 **Team Members**
 
